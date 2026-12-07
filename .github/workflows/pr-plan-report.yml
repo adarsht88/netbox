@@ -12,7 +12,7 @@ jobs:
   preview:
     if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
-    environment: day4-plan
+    environment: Configure Day4-Plan
     permissions:
       contents: read
       id-token: write
@@ -27,7 +27,7 @@ jobs:
       - name: Report missing AWS role ARN
         if: ${{ vars.AWS_ROLE_ARN == '' }}
         run: |
-          echo "::error::Missing AWS_ROLE_ARN in GitHub environment day4-plan. Add the IAM role ARN under Environment variables."
+          echo "::error::Missing AWS_ROLE_ARN in GitHub environment Configure Day4-Plan. Add the IAM role ARN under Environment variables."
           exit 1
 
       - name: Check out the PR
