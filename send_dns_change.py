@@ -18,7 +18,7 @@ class SendDNSChange(Script):
         """Display settings for the NetBox script selector."""
         name = "Send DNS change"
         description = "Send a demo DNS create, update or delete to webhook.site."
-        commit_default = True
+        commit_default = False
         scheduling_enabled = False
 
     def run(self, data, commit):
